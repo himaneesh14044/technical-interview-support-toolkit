@@ -1,0 +1,2 @@
+candidate_reference,role,stage,interviewer, date_local,time_local,time_zone,duration_minutes,meeting_link_status,calendar_invite_status,candidate_confirmation,interviewer_confirmation,owner,next_action,notes
+DEMO-001,Python Automation Engineer,Technical screen,Interviewer A,2026-12-18,10:00,Asia/Kolkata,45,Pending,Pending,Pending,Pending,Coordinator,Confirm interviewer availability,Fictional example only
