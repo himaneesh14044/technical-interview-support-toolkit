@@ -1,0 +1,13 @@
+skill,category,evidence,review_status,interview_focus
+python,Programming,Core language requirement,Validated,Test data structures and maintainable automation design
+selenium,Test Automation,Browser automation requirement,Validated,Wait strategies and stable locator design
+playwright,Test Automation,Browser automation requirement,Validated,Fixtures and parallel execution
+rest api,API & Integration,API validation requirement,Validated,HTTP semantics and contract validation
+sql,Data,Database validation requirement,Validated,Joins and data integrity checks
+github actions,Cloud & DevOps,CI/CD preference,Validated,Pipeline triggers and artifact handling
+docker,Cloud & DevOps,Containerization preference,Validated,Image versus container and test execution
+aws,Cloud & DevOps,Cloud preference,Validated,Core services used by test workloads
+k6,Performance,Performance testing preference,Validated,Workload modelling and thresholds
+agile,Ways of Working,Delivery methodology,Validated,Sprint planning and collaboration
+scrum,Ways of Working,Delivery methodology,Validated,Team ceremonies and impediment handling
+jira,Ways of Working,Planning tool,Validated,Issue lifecycle and traceability
